@@ -1,0 +1,31 @@
+<p-card class="overflow-hidden gap-6 ">
+	<ng-template #header>
+		<div class="relative">
+			<img
+				class="w-full object-cover aspect-square"
+				alt="user header"
+				src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=1700&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+			/>
+		</div>
+	</ng-template>
+	<ng-template #title>
+		<div class="flex flex-col gap-2 -mb-1">
+			<p-tag
+				rounded="true"
+				severity="success"
+				class="w-fit border-green-200 border bg-green-50"
+			>
+				<span class="font-normal text-sm">Interior</span>
+			</p-tag>
+			<span class="text-lg font-semibold">Top 5 Living Room Inspirations</span>
+		</div>
+	</ng-template>
+	<p class="font-medium text-base text-neutral-600 mb-2">
+		Curated vibrants colors for your living, make it pop & calm in the same time.
+	</p>
+	<ng-template #footer>
+		<a class="font-medium text-base text-indigo-700" href="#">
+			<div class="flex gap-2"><span>Read more</span><svg lucideArrowRight></svg></div>
+		</a>
+	</ng-template>
+</p-card>
