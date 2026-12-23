@@ -1,9 +1,9 @@
 import { ApplicationConfig, provideBrowserGlobalErrorListeners } from '@angular/core';
 import { provideRouter } from '@angular/router';
-import { routes } from './app.routes';
-import { providePrimeNG } from 'primeng/config';
 import Aura from '@primeuix/themes/aura';
+import { providePrimeNG } from 'primeng/config';
 import { environment } from '../environments/environment.development';
+import { routes } from './app.routes';
 
 export const appConfig: ApplicationConfig = {
 	providers: [
@@ -17,7 +17,7 @@ export const appConfig: ApplicationConfig = {
 					darkModeSelector: '.my-app-dark',
 					cssLayer: {
 						name: 'primeng',
-						order: 'theme, base, primeng',	
+						order: 'theme, base, primeng',
 					},
 				},
 			},
